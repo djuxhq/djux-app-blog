@@ -1,0 +1,20 @@
+{
+  "name": "blog",
+  "version": "0.1.0",
+  "description": "Posts, categories, tags, comments, publishing workflow, and public blog API",
+  "installed_apps": [
+    "blog"
+  ],
+  "url_prefix": "api/blog/",
+  "requires_apps": [
+    "auth"
+  ],
+  "dependencies": [
+    "djangorestframework>=3.15"
+  ],
+  "migrations": true,
+  "tags": ["blog", "posts", "categories", "tags", "comments", "api"],
+  "author": "djuxhq",
+  "notes": "Requires djux auth. Endpoints: /api/blog/posts/ /api/blog/posts/<slug>/ /api/blog/posts/<slug>/comments/ /api/blog/comments/<id>/ /api/blog/categories/ /api/blog/tags/.",
+  "settings_patch": "DJUX_BLOG_COMMENTS_REQUIRE_APPROVAL = True"
+}
